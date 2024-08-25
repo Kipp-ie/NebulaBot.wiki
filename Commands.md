@@ -186,6 +186,230 @@ Generate an image of an user in jail.
 JAIL="true"
 ```
 
+***
+
+# /lyrics
+
+Generate the lyrics from a song.
+
+## Screenshot
+
+![Lyrics Screenshot](https://cloud-owtpmgkpj-hack-club-bot.vercel.app/0image.png)
+
+## Usage
+
+/lyrics [**song name**]
+
+## API
+[Popcat Lyrics](https://api.popcat.xyz/lyrics?song=never+gonna+give+you+up)
+
+## .env
+```
+LYRICS="true"
+```
+
+***
+
+# /meme
+
+Generate a random meme from Reddit
+
+## Screenshot
+
+![Meme Screenshot](https://cloud-ml2ch519a-hack-club-bot.vercel.app/0image.png)
+
+## Usage
+
+/meme
+
+## API
+
+[Random Meme API](https://meme-api.com/gimme)
+
+## .env
+```
+MEME="true"
+```
+
+***
+
+# /nokia
+Generate an image where you turn someone into a nokia.
+
+## Screenshot
+![Nokia Screenshot](https://cloud-b142zhe7v-hack-club-bot.vercel.app/0image.png)
+
+## Usage
+
+/nokia [**user**]
+
+## API
+
+[Popcat Nokia](https://api.popcat.xyz/nokia?image=)
+
+## .env
+```
+NOKIA="true"
+```
+
+***
+
+# /petpet [**Currently broken**]
+Turns someone into a petpet gif.
+
+## Screenshot
+
+![Petpet screenshot](https://cloud-ioz891k4r-hack-club-bot.vercel.app/0image.png)
+
+## Usage
+
+/petpet [**user**]
+
+## API
+
+[Popcat Petpet](https://api.popcat.xyz/petpet?image=)
+
+## .env
+```
+PETPET="true"
+```
+
+***
+
+# /pickuplines
+
+Generate a random pickupline.
+
+## Screenshot
+
+![Pickuplines Screenshot](https://cloud-kgrvuwxn2-hack-club-bot.vercel.app/0image.png)
+
+## Usage
+
+/pickuplines
+
+## API
+[Popcat Pickupline](https://api.popcat.xyz/petpet?image=)
+
+## .env
+```
+PICKUPLINES="true"
+```
+
+***
+
+# /ping
+Returns pong
+
+## Screenshot
+![Ping Screenshot](https://cloud-2sfpvvevo-hack-club-bot.vercel.app/0image.png)
+
+## Usage
+/ping
+
+## API
+None.
+
+## .env
+```
+PING="true"
+```
+
+***
+
+# /quote
+Turn make someone into a quote.
+
+## Screenshot
+
+![Quote Screenshot](https://cloud-kb4h6p9l7-hack-club-bot.vercel.app/0image.png)
+
+## Usage
+/quote [**user**] [**quote**]
+
+## API
+None.
+
+## .env
+```
+QUOTE="true"
+```
+
+***
+
+# /rps
+Play rock, paper scissors against the bot.
+
+## Screenshot
+![RPS Screenshot](https://cloud-l7bhq79it-hack-club-bot.vercel.app/0image.png)
+
+## Usage
+/rps [**Rock, Paper, Scissors**]
+
+## API
+None.
+
+## .env
+```
+RPS="true"
+```
+
+***
+
+# /sadcat
+Generate a sadcat meme.
+
+## Screenshot
+![Sadcat Screenshot](https://cloud-j0v0oo75i-hack-club-bot.vercel.app/0image.png)
+
+## Usage
+/sadcat [**prompt**]
+
+## API
+[Popcat Sadcat](https://api.popcat.xyz/sadcat?image=)
+
+## .env
+```
+SADCAT="true"
+```
+
+***
+
+# /ship
+Ship two people.
+
+## Screenshot
+![Ship Screenshot](https://cloud-9tez5ant6-hack-club-bot.vercel.app/0image.png)
+
+## Usage
+/ship [**user1**] [**user2**]
+
+## API
+[Popcat Ship](https://api.popcat.xyz/ship)
+
+## .env
+```
+SHIP="true"
+```
+
+***
+
+# /wyr
+Generate a Would you Rather with reactions.
+
+## Screenshot
+![WYR Screenshot](https://cloud-714b0baz8-hack-club-bot.vercel.app/0image.png)
+
+## Usage
+/wyr
+
+## API
+[Popcat WYR](https://api.popcat.xyz/wyr)
+
+## .env
+```
+WYR="true"
+```
 
 
 
